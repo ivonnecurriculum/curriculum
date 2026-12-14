@@ -26,7 +26,7 @@ export const DEFAULT_PROFILE_DATA = {
         github: '',
         photoUrl: '',
         cvPdfUrl: '',
-        web3formsKey: '',
+        web3formsKey: '9ef92092-4c46-4b0d-9753-9c689bd294e3',
         availability: '',
         heroHandwriting: '',
         contactHandwriting: '¡Gracias por visitar mi perfil! ♡',

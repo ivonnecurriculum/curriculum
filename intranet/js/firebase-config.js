@@ -14,7 +14,8 @@
 export const CUSTOM_FIREBASE_STORAGE_KEY = 'cv_intranet_custom_firebase_v1';
 
 const DEFAULT_ADMIN_EMAILS = [
-    'ivonne.curriculum@gmail.com'
+    'ivonne.curriculum@gmail.com',
+    'ivonnecaceres24@gmail.com'
 ];
 
 const DEFAULT_FIREBASE_CONFIG = {
