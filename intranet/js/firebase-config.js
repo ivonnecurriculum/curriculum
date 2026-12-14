@@ -1,6 +1,6 @@
 // ============================================================================
 // CONFIGURACIÓN DE FIREBASE — INTRANET PRIVADA CV ATS & PORTFOLIO DINÁMICO
-// Proyecto conectado por defecto: curriculum-efcdf
+// Proyecto conectado por defecto: ivonne-curriculum
 // ============================================================================
 // Nota: En Firebase Web Apps, firebaseConfig es un identificador público del
 // proyecto. La seguridad real vive en Authentication (Google Sign-In) +
@@ -14,18 +14,17 @@
 export const CUSTOM_FIREBASE_STORAGE_KEY = 'cv_intranet_custom_firebase_v1';
 
 const DEFAULT_ADMIN_EMAILS = [
-    'tiare.perezconcha@gmail.com',
-    'tiare.carrera.2014@gmail.com'
+    'ivonne.curriculum@gmail.com'
 ];
 
 const DEFAULT_FIREBASE_CONFIG = {
-    apiKey: 'AIzaSyCf1ZfZ0IcQni53Wv5Zo3OOGaODe3oiyck',
-    authDomain: 'curriculum-efcdf.firebaseapp.com',
-    projectId: 'curriculum-efcdf',
-    storageBucket: 'curriculum-efcdf.firebasestorage.app',
-    messagingSenderId: '354853422136',
-    appId: '1:354853422136:web:f3637daf89aa149824d2cd',
-    measurementId: 'G-G1DWW0G8FF'
+    apiKey: 'AIzaSyDt2FuU9_jQb-ynAi6rKUdqt07e9G4x6jU',
+    authDomain: 'ivonne-curriculum.firebaseapp.com',
+    projectId: 'ivonne-curriculum',
+    storageBucket: 'ivonne-curriculum.firebasestorage.app',
+    messagingSenderId: '759641423560',
+    appId: '1:759641423560:web:dadf2996efdcbadfb66ffd',
+    measurementId: 'G-YQ7JK5QB8Z'
 };
 
 function loadBrowserOverride() {
